@@ -1,0 +1,15 @@
+{
+  "doctors": [
+    { "id": 1, "name": "Dr. Alice Smith", "specialization": "Cardiology" },
+    { "id": 2, "name": "Dr. Bob Johnson", "specialization": "Neurology" },
+    { "id": 3, "name": "Dr. Clara Lee", "specialization": "Pediatrics" }
+  ],
+  "patients": [
+    { "id": 101, "name": "John Doe", "age": 30 },
+    { "id": 102, "name": "Jane Roe", "age": 25 }
+  ],
+  "appointments": [
+    { "id": 1, "doctorId": 1, "patientId": 101, "date": "2026-03-10", "time": "10:00" },
+    { "id": 2, "doctorId": 2, "patientId": 102, "date": "2026-03-11", "time": "14:00" }
+  ]
+}
